@@ -9467,7 +9467,7 @@
   },
   {
     "legalLicenseName": "EVOLVE DAY SERVICES",
-    "streetName": "EVOLVE DAY SERVICES",
+    "streetName": "Evolve Day Services",
     "ccldLicenseNumber": "198603865",
     "licenseStatus": "Active",
     "licenseType": "ADULT DAY CARE",
@@ -9489,12 +9489,32 @@
     "facilityDetails": {
       "licensedCapacity": 60,
       "decryptedProgramType": "Adult Day Program",
-      "programFocus": "",
+      "programFocus": "Provides structured daytime activities, life skills training, community integration, and therapeutic programming for adults with developmental disabilities.",
       "minimumAge": 18,
       "languagesSupported": [
         "English"
       ],
-      "selfDeterminationAccepted": "Unknown"
+      "facilityFeatures": [
+        "Wheelchair Accessible",
+        "Outdoor Space",
+        "Sensory Room",
+        "Computer Lab",
+        "Commercial Kitchen",
+        "Vocational Workshop"
+      ],
+      "activitiesOffered": [
+        "Arts and Crafts",
+        "Music Therapy",
+        "Life Skills Training"
+      ],
+      "parentOrganization": "Total Life Care, Inc.",
+      "daysOfOperation": "Monday–Friday",
+      "selfDeterminationAccepted": "Unknown",
+      "populationSpecialization": [
+        "Autism",
+        "Down Syndrome",
+        "Intellectual Disabilities"
+      ]
     },
     "fundingMechanics": {
       "fundingSourceCategory": "DDS/Regional Center",
@@ -9508,7 +9528,7 @@
     "qualitativeInsights": {
       "parentReviews": []
     },
-    "completenessScore": 0,
+    "completenessScore": 68,
     "lastVerifiedDate": "2026-12-03",
     "dataSourceNotes": "Pipeline import 2026-12-03. Geocode: ccld."
   }
