@@ -184,7 +184,7 @@
   },
   {
     "legalLicenseName": "COMMUNITY COMPASS  THE",
-    "streetName": "COMMUNITY COMPASS  THE",
+    "streetName": "Community Compass, The",
     "ccldLicenseNumber": "32701910",
     "licenseStatus": "Active",
     "licenseType": "ADULT DAY CARE",
@@ -200,18 +200,31 @@
       }
     },
     "contact": {
-      "phone": "(925) 404-3735",
+      "phone": "(209) 223-3845",
       "websiteUrl": ""
     },
     "facilityDetails": {
       "licensedCapacity": 60,
       "decryptedProgramType": "Adult Day Program",
-      "programFocus": "",
+      "programFocus": "Provides adult day program services focused on social activities, daily living skills, and community integration for adults.",
       "minimumAge": 18,
       "languagesSupported": [
         "English"
       ],
-      "selfDeterminationAccepted": "Unknown"
+      "facilityFeatures": [
+        "Wheelchair Accessible",
+        "Outdoor Space"
+      ],
+      "activitiesOffered": [
+        "Arts and Crafts",
+        "Life Skills Training"
+      ],
+      "daysOfOperation": "Monday–Friday",
+      "selfDeterminationAccepted": "Unknown",
+      "populationSpecialization": [
+        "Autism",
+        "Intellectual Disabilities"
+      ]
     },
     "fundingMechanics": {
       "fundingSourceCategory": "DDS/Regional Center",
@@ -225,7 +238,7 @@
     "qualitativeInsights": {
       "parentReviews": []
     },
-    "completenessScore": 0,
+    "completenessScore": 63,
     "lastVerifiedDate": "2026-12-09",
     "dataSourceNotes": "Pipeline import 2026-12-09. Geocode: ccld."
   }
