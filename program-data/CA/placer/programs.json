@@ -869,7 +869,7 @@
   },
   {
     "legalLicenseName": "Imagine Functional Living Skills Program LLC",
-    "streetName": "Imagine Functional Living Skills Program LLC",
+    "streetName": "Imagine Functional Living Skills Program",
     "ccldLicenseNumber": "315920599",
     "licenseStatus": "Active",
     "licenseType": "ADULT DAY CARE",
@@ -886,17 +886,36 @@
     },
     "contact": {
       "phone": "(530) 537-2364",
-      "websiteUrl": ""
+      "websiteUrl": "https://imagineflsp.com"
     },
     "facilityDetails": {
       "licensedCapacity": 30,
       "decryptedProgramType": "Adult Day Program",
-      "programFocus": "",
+      "programFocus": "Provides functional living skills, vocational training, and community-based activities to support adults with intellectual and developmental disabilities in achieving greater independence.",
       "minimumAge": 18,
       "languagesSupported": [
         "English"
       ],
-      "selfDeterminationAccepted": "Unknown"
+      "facilityFeatures": [
+        "Wheelchair Accessible",
+        "Outdoor Space",
+        "Sensory Room",
+        "Computer Lab",
+        "Commercial Kitchen",
+        "Vocational Workshop"
+      ],
+      "activitiesOffered": [
+        "Arts and Crafts",
+        "Music Therapy",
+        "Life Skills Training"
+      ],
+      "daysOfOperation": "Monday–Friday",
+      "selfDeterminationAccepted": "Unknown",
+      "populationSpecialization": [
+        "Autism",
+        "Down Syndrome",
+        "Intellectual Disabilities"
+      ]
     },
     "fundingMechanics": {
       "fundingSourceCategory": "DDS/Regional Center",
@@ -910,7 +929,7 @@
     "qualitativeInsights": {
       "parentReviews": []
     },
-    "completenessScore": 0,
+    "completenessScore": 73,
     "lastVerifiedDate": "2026-12-16",
     "dataSourceNotes": "Pipeline import 2026-12-16. Geocode: ccld."
   }
