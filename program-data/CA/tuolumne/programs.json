@@ -142,7 +142,7 @@
   },
   {
     "legalLicenseName": "COMMUNITY COMPASS  THE",
-    "streetName": "COMMUNITY COMPASS  THE",
+    "streetName": "The Community Compass",
     "ccldLicenseNumber": "552701927",
     "licenseStatus": "Active",
     "licenseType": "ADULT DAY CARE",
@@ -164,12 +164,24 @@
     "facilityDetails": {
       "licensedCapacity": 49,
       "decryptedProgramType": "Adult Day Program",
-      "programFocus": "",
+      "programFocus": "Provides adult day program and support services for adults with developmental or intellectual disabilities, helping them build independence and community living skills.",
       "minimumAge": 18,
       "languagesSupported": [
         "English"
       ],
-      "selfDeterminationAccepted": "Unknown"
+      "facilityFeatures": [
+        "Wheelchair Accessible"
+      ],
+      "activitiesOffered": [
+        "Life Skills Training"
+      ],
+      "daysOfOperation": "Monday–Friday",
+      "hoursOfOperation": "8:00am–5:00pm",
+      "selfDeterminationAccepted": "Unknown",
+      "populationSpecialization": [
+        "Autism",
+        "Intellectual Disabilities"
+      ]
     },
     "fundingMechanics": {
       "fundingSourceCategory": "DDS/Regional Center",
@@ -183,7 +195,7 @@
     "qualitativeInsights": {
       "parentReviews": []
     },
-    "completenessScore": 0,
+    "completenessScore": 71,
     "lastVerifiedDate": "2026-12-24",
     "dataSourceNotes": "Pipeline import 2026-12-24. Geocode: ccld."
   }
